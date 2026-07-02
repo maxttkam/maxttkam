@@ -1,5 +1,4 @@
 # Hi, I'm Max 👋
-
 ### Backend Developer · Open Source Enthusiast · Linux User
 
 ![Profile Views](https://komarev.com/ghpvc/?username=maxttkam&label=Profile%20Views&color=blue&style=flat)
@@ -7,7 +6,6 @@
 ---
 
 ## 🧭 About Me
-
 - 🔭 Individual programmer with years of hands-on experience across systems and web development
 - 🌱 Currently exploring open source contributions and expanding into new ecosystems
 - 💬 Comfortable working across the stack — from shell scripts to backend services
@@ -15,8 +13,10 @@
 
 ---
 
-## 🛠️ Languages & Tools
+![Quote](https://github-readme-quotes-bay.vercel.app/quote?theme=dark&animation=default&layout=socrates&font=Architect&quoteType=random&bgColor=black&fontColor=plum)
+---
 
+## 🛠️ Languages & Tools
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -37,14 +37,13 @@
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maxttkam&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maxttkam&layout=compact&theme=transparent&hide_border=true)
 ![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=maxttkam&theme=transparent&hide_border=true)
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=maxttkam&theme=transparent&column=4&margin-w=15&margin-h=15)
 
 ---
 
 ## 📫 Connect with Me
-
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maxttkam)
 
 ---
